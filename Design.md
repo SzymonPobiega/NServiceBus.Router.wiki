@@ -51,7 +51,7 @@ Each intent is associated with a different type of routing.
 
 ### Send
 
-Messages with `send` intent are routed using the [[RouteTable|RouteTable]] configured for the router.
+Messages with `send` intent are routed using the [[Route Table|Route Table]] configured for the router.
 
 ### Publish
 
@@ -63,4 +63,4 @@ Messages with `reply` intent are routed back to the sender of an original messag
 
 ### Subscribe and Unsubscribe
 
-These messages are routed using the [[RouteTable|RouteTable]] configured for the router. They are special messages that inform the recipient (be it regular endpoint or router) that the sender wants to get notified about evens of a given type. 
+These messages are routed using the [[Route Table|Route Table]] configured for the router. They are special messages that inform the recipient (be it regular endpoint or router) that the sender wants to get notified about evens of a given type. 
