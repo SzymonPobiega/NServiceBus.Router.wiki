@@ -1,5 +1,3 @@
-# Design
-
 The NServiceBus Router, just like a normal networking router, consists of multiple interfaces and the interconnection between them. It has been modeled after the Linux [iptables](https://netfilter.org/projects/iptables/index.html) packet filtering tool. The following diagram shows a router with two interfaces
 
 ```
